@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sara Candelario">
+    <meta name="description" content="Inscripción a las Jornadas Gastronómicas de Cocina Canaria">
+    <title>Inscripción — Jornadas Gastronómicas</title>
+    <link rel="shortcut icon" href="./assets/images/canario.svg" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/main.scss">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <include src="./views/partials/navbar.html"></include> <!--añadeo el navbar-->
+    
+  <!-- Header -->
+  <header class="relative bg-gradient-to-r from-teal-700 via-teal-600 to-teal-800 text-white py-24 overflow-hidden">
+        <!-- Decorative circles -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-teal-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-teal-900 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="inline-block mb-4 px-4 py-2 bg-white bg-opacity-20 rounded-full text-sm font-semibold backdrop-blur-sm">
+                    ✨ Plazas limitadas
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    Inscripción a las<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 to-yellow-400">
+                        Jornadas Gastronómicas
+                    </span>
+                </h1>
+                <p class="text-xl text-teal-100 mb-8">
+                    Completa el formulario y asegura tu plaza en el evento culinario del año
+                </p>
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex flex-col items-center justify-center backdrop-blur-sm">
+                        <i class="fas fa-calendar-check text-lg"></i>
+                        <span class="text-xs mt-1">15-20 Diciembre</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex flex-col items-center justify-center backdrop-blur-sm">
+                        <i class="fas fa-map-marker-alt text-lg"></i>
+                        <span class="text-xs mt-1">Islas Canarias</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex flex-col items-center justify-center backdrop-blur-sm">
+                        <i class="fas fa-users text-lg"></i>
+                        <span class="text-xs mt-1">150+ participantes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+  <!-- Formulario -->
+  <main class="py-12">
+    <div class="max-w-3xl mx-auto px-4">
+      <form class="bg-white rounded-2xl shadow-lg p-6 md:p-10 space-y-8">
+
+        <!-- Datos personales -->
+        <section>
+          <h2 class="text-xl font-semibold text-teal-700 mb-4">
+            Datos personales
+          </h2>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium mb-1">
+                Nombre completo
+              </label>
+              <input
+                type="text"
+                class="w-full rounded-lg border-gray-300 focus:border-teal-700 focus:ring-teal-700"
+                placeholder="Tu nombre y apellidos"
+              />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium mb-1">
+                Email
+              </label>
+              <input
+                type="email"
+                class="w-full rounded-lg border-gray-300 focus:border-teal-700 focus:ring-teal-700"
+                placeholder="correo@ejemplo.com"
+              />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium mb-1">
+                Teléfono
+              </label>
+              <input
+                type="tel"
+                class="w-full rounded-lg border-gray-300 focus:border-teal-700 focus:ring-teal-700"
+                placeholder="600 000 000"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Talleres -->
+        <section>
+          <h2 class="text-xl font-semibold text-teal-700 mb-4">
+            Talleres
+          </h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Comida Fusión
+            </label>
+
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Recetas Veganas
+            </label>
+
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Postres
+            </label>
+
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Menú Festivo
+            </label>
+
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Pastelería Creativa
+            </label>
+          </div>
+        </section>
+
+        <!-- Charlas -->
+        <section>
+          <h2 class="text-xl font-semibold text-teal-700 mb-4">
+            Charlas
+          </h2>
+
+          <div class="space-y-3">
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Cocina Tradicional
+            </label>
+
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Sostenibilidad
+            </label>
+
+            <label class="flex items-center gap-3">
+              <input type="checkbox" class="text-teal-700 focus:ring-teal-700">
+              Nutrición
+            </label>
+          </div>
+        </section>
+
+        <!-- Botón -->
+        <div class="text-center pt-4">
+          <button
+            type="submit"
+            class="bg-teal-700 text-white font-semibold px-8 py-3 rounded-lg hover:bg-teal-800 transition-colors"
+          >
+            Enviar inscripción
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </main>
+
+  <include src="./views/partials/footer.html"></include>
+
+</body>
+
+</html>

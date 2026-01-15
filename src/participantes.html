@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sara Candelario">
+    <meta name="description" content="Conoce a los participantes de las Jornadas Gastronómicas">
+    <title>Participantes — Jornadas Gastronómicas</title>
+    <link rel="shortcut icon" href="./assets/images/canario.svg" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/main.scss">
+</head>
+<body>
+    
+    <include src="./views/partials/navbar.html"></include>
+
+    <header class="bg-teal-700 text-white py-16 md:py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                Participantes de las Jornadas
+            </h1>
+            <p class="text-xl text-teal-100">
+                Conoce a todas las personas del proyecto
+            </p>
+        </div>
+    </header>
+
+    <!--charlas-->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">
+                Charlas
+            </h2>
+            
+            <!--participantes:-->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona1.jpg",
+                        "name": "Pepa Martín",
+                        "description": "Chef especializada en cocina tradicional canaria"
+                    }'>
+                    </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona2.jpg",
+                        "name": "Lili López",
+                        "description": "Estudiante de sostenibilidad alimentaria y foodie"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona3.jpg",
+                        "name": "Edhara Dressler",
+                        "description": "Dueña de Restaurante Fusión con estrella Michelín"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona4.jpg",
+                        "name": "Tomás Tomillo",
+                        "description": "Nutricionista especializado en relación con la comida"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona9.jpg",
+                        "name": "Mariam Alcaráz",
+                        "description": "Chef especializada en comida vegana"
+                    }'>
+                </include>
+                
+            </div>
+        </div>
+    </section>
+
+    <!--talleres -->
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">
+                Talleres
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona5.jpg",
+                        "name": "Ricardo Peña",
+                        "description": "Comida Fusión"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona6.jpg",
+                        "name": "Veggie Rules",
+                        "description": "Recetas canarias veganizadas"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona7.jpg",
+                        "name": "Teodora Marichal",
+                        "description": "Dulces y postres de las 8 islas"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona8.jpg",
+                        "name": "Aday Afonso",
+                        "description": "Prepara tu menú para estas fiestas"
+                    }'>
+                </include>
+                
+                <include src="./views/components/participant-card.html"
+                    locals='{
+                        "image": "./assets/images/persona10.jpg",
+                        "name": "Jimena González",
+                        "description": "Pastelería creativa"
+                    }'>
+                </include>
+                
+            </div>
+        </div>
+    </section>
+
+    <!--final bonito-->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="bg-gradient-to-r from-teal-700 to-teal-900 text-white rounded-2xl p-8 md:p-12 text-center">
+                <h2 class="text-teal-100 text-xl md:text-2xl font-semibold mb-4">
+                    ¿Quieres ser parte de esto?
+                </h2>
+                <p class="text-xl mb-8 text-teal-100">
+                    Inscríbete ahora y reserva tu plaza en las jornadas
+                </p>
+                <a href="inscripcion.html" class="btn-primary">
+                    Inscríbete
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <include src="./views/partials/footer.html"></include>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+</body>
+</html>

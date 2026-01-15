@@ -1,27 +1,195 @@
 <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sara Candelario">
+    <meta name="description" content="Jornadas Gastronómicas de Cocina Canaria - Descubre talleres y charlas">
+    <title>Jornadas Gastronómicas</title>
+    <link rel="shortcut icon" href="./assets/images/canarioBlanco.svg" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/main.scss">
+</head>
+<body>
+    
+    <include src="./views/partials/navbar.html"></include>
 
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss"><!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
-  </head>
-  <body>
-    <div class="uoc-container">
-      <picture>
-        <source srcset="./assets/images/logo.png?as=webp&width=350" type="image/webp" />
-        <img src="./assets/images/logo.png?width=350" alt="Universitat Oberta de Catalunya" class="uoc-logo" />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
+    <header class="relative h-screen min-h-[600px] flex items-center justify-center">
+        
+      <!--imagen de fondo-->
+        <figure class="absolute inset-0 w-full h-full">
+            <img
+                src="./assets/images/vistas-mar-tenerife.jpg"
+                alt="Paisaje de la costa con montañas de fondo"
+                class="w-full h-full object-cover"
+                width="1000"
+                height="667"
+                fetchpriority="high"
+            />
+            <!--para mejorar lectura-->
+            <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+            
+            <!--su caption-->
+            <figcaption class="absolute bottom-4 right-4 text-white text-xs bg-black bg-opacity-50 px-3 py-2 rounded">
+                <span>
+                    Foto de 
+                    <a href="https://unsplash.com/es/@luandmario" 
+                       class="underline hover:text-teal-300" 
+                       title="Página del autor">Maria Lupan</a> 
+                    en 
+                    <a href="https://unsplash.com/es/fotos/coche-blanco-que-pasa-por-la-carretera-OkuM6V9m9l0" 
+                       class="underline hover:text-teal-300" 
+                       title="Página de origen de la imagen">Unsplash</a>
+                </span>
+            </figcaption>
+        </figure>
+        
+
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">
+                Jornadas de Cocina Canaria
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 drop-shadow-md">
+                ¡Descubre talleres y charlas para todos los gustos!
+            </p>
+        </div>
+    </header>
+
+
+    <div class="bg-gray-50 py-8 text-center">
+        <a href="inscripcion.html" class="btn-primary inline-flex items-center gap-2">
+            Inscríbete
+            <i class="fa-regular fa-envelope"></i>
+        </a>
     </div>
-    <include src="./views/footer.html"></include>
-    <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
-  </body>
+
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">¿Qué ofrecemos?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                
+              <!--charlas -->
+                <include src="./views/components/card.html"
+                    locals='{
+                        "icon": "comments",
+                        "title": "Charlas inspiradoras",
+                        "description": "Escucha a expertos hablar sobre cocina canaria, sostenibilidad y nutrición"
+                    }'>
+                    </include>
+                
+                <!--talleres -->
+                <include src="./views/components/card.html" 
+                    locals='{
+                        "icon": "hand-sparkles",
+                        "title": "Talleres prácticos",
+                        "description": "Aprende técnicas culinarias de la mano de chefs profesionales"
+                    }'>
+                </include>
+                
+                <!--networking -->
+                <include src="./views/components/card.html" 
+                    locals='{
+                        "icon": "users",
+                        "title": "Networking",
+                        "description": "Conoce a otros amantes de la gastronomía canaria"
+                    }'>
+                </include>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                    Una experiencia gastronómica única
+                </h2>
+                <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                    Las Jornadas Gastronómicas de Cocina Canaria son un evento dedicado 
+                    a celebrar la riqueza culinaria de nuestras islas. Durante estos días, 
+                    profesionales y aficionados se reúnen para compartir conocimientos, 
+                    técnicas y, sobre todo, pasión por nuestra gastronomía.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Desde platos tradicionales hasta fusiones innovadoras, pasando por 
+                    repostería creativa y opciones veganas, hay algo para cada paladar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title">Próximos eventos</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto">
+                
+                <include src="./views/components/service-item.html"
+                    locals='{
+                        "icon": "calendar-day",
+                        "title": "Charlas magistrales",
+                        "description": "Diciembre 15-16 | Conoce a expertos en cocina tradicional y fusión"
+                    }'>
+                </include>
+                
+                <include src="./views/components/service-item.html"
+                    locals='{
+                        "icon": "utensils",
+                        "title": "Talleres prácticos",
+                        "description": "Diciembre 17-18 | Aprende a preparar platos canarios paso a paso"
+                    }'>
+                </include>
+                
+                <include src="./views/components/service-item.html"
+                    locals='{
+                        "icon": "award",
+                        "title": "Concurso de recetas",
+                        "description": "Diciembre 19 | Participa y gana premios increíbles"
+                    }'>
+                </include>
+                
+                <include src="./views/components/service-item.html"
+                    locals='{
+                        "icon": "glass-cheers",
+                        "title": "Cena de clausura",
+                        "description": "Diciembre 20 | Celebra con todos los participantes"
+                    }'>
+                </include>
+                
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="participantes.html" class="btn-primary inline-block">
+                    Ver participantes
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!--final-->
+    <section class="py-16 md:py-24 bg-gradient-to-br from-teal-700 to-teal-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                ¿Listo para vivir esta experiencia?
+            </h2>
+            <p class="text-xl mb-8 text-teal-100 max-w-2xl mx-auto">
+                No te pierdas las Jornadas Gastronómicas de Cocina Canaria. 
+                Las plazas son limitadas.
+            </p>
+            <a href="inscripcion.html" class="bg-white text-teal-800 font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors inline-flex items-center gap-2">
+                Inscríbete ahora
+                <i class="fa-regular fa-envelope"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <include src="./views/partials/footer.html"></include>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+</body>
 </html>
